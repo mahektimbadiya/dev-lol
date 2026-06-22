@@ -1,0 +1,173 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/theam/theam.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+
+
+h1,h2,h3,h4,h5,h6,p{
+    padding: 0px;
+    margin: 0px;
+}
+
+.BackGround-Color{
+    background-color: var(--background-color-blue);
+    position: relative;
+    // display: flex;
+    // align-items: center; 
+
+    .Container{
+        padding: 0 20px;
+        margin: 0 auto;
+        max-width: 1280px;
+        height: 100vh;
+
+        .Grid-Container{
+            display: grid;
+            grid-template-columns: 721px minmax(0, 1fr);
+            gap: 0 20px;
+            justify-content: space-between;
+
+            .Lol-Grid{
+
+                .Lol-img-1{
+
+                    img{
+                        width: 112px;
+                        height: 112px;
+                        animation: scale-now 3s infinite
+                    }
+                }
+                .Lol-text-1{
+
+                    h1{
+                        @include heading-1-55;
+                        margin-bottom: 30px
+                    }
+                }
+                .Lol-button{
+
+                    button{
+                        @include button;
+
+                        span{
+                            padding-right: 13px;
+                        }
+                        img{
+                            max-width: 100%;
+                        }
+                    }
+                }
+                .Lol-img-2{
+                    margin-top: 60px;
+                }
+            }
+
+            .Lol-Grid{
+
+                .Image-Alignment{
+                    position: relative;
+                    display: flex;
+                    align-items: center;
+
+                    .First-Image{
+                        position: relative;
+
+                        .Extra-img-1{
+
+                            img{
+                                background-repeat: no-repeat;
+                                background-size: cover;
+                                width: 36px;
+                                height: 30px;
+                                position: absolute;
+                                top: 0;
+                                right: -15px;
+                                animation: up-down 3s infinite;
+                            }
+                        }
+                        img{
+                            width: 148px;
+                            animation: down-up 3s infinite;
+                        }
+                        .Half-Round{
+
+                            img{
+                                width: 65px;
+                                height: 60px;
+                                background-repeat: no-repeat;
+                                background-size: cover;
+                                position: absolute;
+                                bottom: -10%;
+                                animation: none;
+                            }
+                        }
+                        .Bolt-Round{
+
+                            img{
+                                width: 35px;
+                                height: 35px;
+                                right: -12px;
+                                background-repeat: no-repeat;
+                                background-size: cover;
+                                position: absolute;
+                                bottom: -12%;
+                                animation: none;
+                            }
+                        }
+                    }
+
+                    .Second-Image{
+                        position: relative;
+
+                        img{
+                            width: 254px;
+                            position: relative;
+                            top: 75px;
+                            animation: down-up 3s infinite;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@keyframes up-down{
+    0%{
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(-10px);
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+}
+
+@keyframes down-up{
+    0%{
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(10px);
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+}
+
+@keyframes scale-now{
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.5);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
